@@ -1,0 +1,25 @@
+KEY RESULTS TO CHECK IN MYSQL WORKBENCH
+=========================================
+
+Total revenue: 75,600.00
+Average product price: 12,610.00
+Number of customers: 5
+Number of orders: 5
+
+Revenue by category:
+Electronics: 57,400.00
+Furniture: 19,500.00
+Stationery: 3,500.00
+Accessories: 1,000.00
+
+Customer revenue:
+Aarav Sharma: 57,400.00
+Meera Patel: 13,000.00
+Diya Verma: 7,500.00
+Kabir Singh: 2,500.00
+Rohan Gupta: 0.00
+
+Average revenue per purchasing user: 18,900.00
+
+Note: These values are based on the sample records inserted by task3_mysql.sql.
+Run the SQL in MySQL Workbench to capture authentic result-grid screenshots.
